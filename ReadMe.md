@@ -8,6 +8,8 @@ Building enterprise applications and practical AI workflows across consumer inte
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=flat-square&logo=googlechrome&logoColor=white)](https://amit-portfolioo.netlify.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kamit9171/) [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-Profile-F48024?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/kamit9171)
 
+[About](#about) · [Experience](#experience) · [Featured projects](#featured-projects) · [Core technologies](#core-technologies) · [GitHub stats](#github-at-a-glance)
+
 </div>
 
 ---
@@ -24,6 +26,26 @@ Software Engineer with **5+ years of experience** building backend services and 
 | **Publicis Sapient** | Associate Software Development Engineer | Apr 2025–Dec 2025 |
 | **Capgemini** | Professional 1 / Software Engineer Lead | Feb 2024–Mar 2025 |
 | **Wipro** | Java Full Stack Developer | Nov 2021–Dec 2023 |
+
+## Featured projects
+
+### [Saree Collection Store](https://github.com/kamit9171/Ecommerce-Saree-Collection)
+
+E-commerce experience with product filtering, sorting, product details, and a cart-to-checkout flow.  
+**Stack:** Angular · Spring Boot · Spring Security · Docker Compose · PostgreSQL  
+[Live demo](https://kamit-ecommerce.netlify.app/) · [Source code](https://github.com/kamit9171/Ecommerce-Saree-Collection)
+
+### [Employee Management with JWT](https://github.com/kamit9171/Employee-Management-system-with-jwt-frontend-and-backend)
+
+JWT-secured admin dashboard with authenticated CRUD operations for employee records.  
+**Stack:** Angular · Spring Boot · JPA · Hibernate · Mockito  
+[Live demo](https://employee-jwt.netlify.app/) · [Source code](https://github.com/kamit9171/Employee-Management-system-with-jwt-frontend-and-backend)
+
+### [Song Application](https://github.com/kamit9171/song_Application_With_Angular_and_Springboot)
+
+Full-stack app for managing a song collection, searching tracks, and creating playlists.  
+**Stack:** Angular · Spring Boot · Spring Security · Docker · PostgreSQL  
+[Live demo](https://song-application-kamit9171.netlify.app/) · [Source code](https://github.com/kamit9171/song_Application_With_Angular_and_Springboot)
 
 ## Core technologies
 
